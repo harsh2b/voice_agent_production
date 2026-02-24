@@ -1,0 +1,18 @@
+# Core
+pydantic-settings
+python-dotenv
+
+# AI / Agents
+autogen-core
+autogen-ext[openai]
+
+# Audio / Real-time
+fastrtc[vad,stt,tts]
+pyaudio
+soundfile
+numpy
+
+# Network
+websockets
+uvicorn   # For future FastAPI integration
+fastapi  # For future FastAPI integration
